@@ -84,6 +84,7 @@ xlabel('k'); ylabel('Phase (radians)');
 # OUTPUT: 
 1.Direct method
 <img width="956" height="855" alt="Screenshot 2026-12-08 095909" src="https://github.com/user-attachments/assets/b298de90-2759-49a6-89f5-d46ed8ee1b58" />
+
 2.FFT
 <img width="907" height="811" alt="Screenshot 2026-12-08 100130" src="https://github.com/user-attachments/assets/1090d99e-0b78-48e3-b8aa-4d1af51778d9" />
 
